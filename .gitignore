@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Data and reports
+/data/guru_audit.db
+/data/prices/
+/reports/

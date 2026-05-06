@@ -1,0 +1,12 @@
+typer
+rich
+pandas
+numpy
+requests
+beautifulsoup4
+feedparser
+matplotlib
+seaborn
+pyyaml
+tabulate
+yfinance

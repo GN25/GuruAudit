@@ -1,0 +1,8 @@
+[project]
+name = "guru-audit"
+version = "0.1.0"
+description = "Fake Guru Accuracy Audit"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
